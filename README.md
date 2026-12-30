@@ -22,6 +22,8 @@ A blank PHP-based project template for not-quite-developers — when your future
 
 Prefer a completely empty template? Try the minimal **[Settler Lite](https://github.com/kiriniy/settler-lite)** (~100 KB, no extras).  
 
+![Settler Preview](https://raw.githubusercontent.com/kiriniy/kiriniy.github.io/a231203e813529389a87c7ac05bbdf675f3362e9/docs/settler/assets/img/settler-repo-preview.png)
+
 ## Philosophy
 
 At some point, we became overwhelmed by frameworks, building tools, and dependency trees. However, most websites don't need React, Node.js, Docker, Webpack, or dozens of dependencies in json-configs to get the job done. Web development has become overly complicated due to the assumption that everyone needs the same tools as large corporations, even for a five-page website or landing page.
@@ -199,4 +201,4 @@ Settler is a template with no database, user input, or authentication. The main 
 
 ## License
 
-Released by [Kirill Nikitin](https://github.com/Kiriniy) under [MIT License](https://github.com/kiriniy/settler/blob/master/LICENSE), 2020—2025
+Released by [Kirill Nikitin](https://github.com/Kiriniy) under [MIT License](https://github.com/kiriniy/settler/blob/master/LICENSE), 2020—2027
