@@ -20,9 +20,7 @@
 
 A blank PHP-based project template for not-quite-developers — when your future website is too complex for static HTML, but not complicated enough for a CMS and database.
 
-Prefer a completely empty template? Try the minimal **[Settler Lite](https://github.com/kiriniy/settler-lite)** (~100 KB, no extras).  
-
-![Settler Preview](https://raw.githubusercontent.com/kiriniy/kiriniy.github.io/a231203e813529389a87c7ac05bbdf675f3362e9/docs/settler/assets/img/settler-repo-preview.png)
+Prefer a completely empty template? Try the minimal **[Settler Lite](https://github.com/kiriniy/settler-lite)** (~100 KB, no extras).
 
 ## Philosophy
 
@@ -48,6 +46,8 @@ Tools like Webflow, Wix, or Squarespace let you build sites fast without coding.
  - **Small businesses** that use shared hosting services with Apache and PHP.
  - **Freelancers** who are looking for a way to deliver a working site in hours, not days.
  - **Anyone** who wants to control every page and every line on it.
+
+![Settler Preview](https://raw.githubusercontent.com/kiriniy/kiriniy.github.io/a231203e813529389a87c7ac05bbdf675f3362e9/docs/settler/assets/img/settler-repo-preview.png)
 
 ## Browser Support
 
